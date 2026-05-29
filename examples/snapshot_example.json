@@ -1,0 +1,47 @@
+{
+  "snapshot_time_ms": 1780010000000,
+  "source": "hyperliquid_official_ws",
+  "selection": {
+    "symbols": ["BTC", "ETH", "xyz:SP500"],
+    "wallet": null
+  },
+  "all_mids": {
+    "BTC": "73500.0",
+    "ETH": "2015.0",
+    "xyz:SP500": "7567.5"
+  },
+  "markets": {
+    "BTC": {
+      "mid": "73500.0",
+      "mark": "73501.0",
+      "oracle": "73502.0",
+      "funding": "0.0000125",
+      "open_interest": "32395.0",
+      "day_notional_volume": "3244138716.0",
+      "l2": {
+        "time": 1780010000000,
+        "best_bid": {"px": "73499.0", "sz": "1.2", "n": 4},
+        "best_ask": {"px": "73500.0", "sz": "0.8", "n": 2},
+        "spread": "1",
+        "bid_depth_20": "100.1",
+        "ask_depth_20": "88.5",
+        "top20_imbalance": "0.061521"
+      },
+      "bbo": null,
+      "candle": null,
+      "last_window": {
+        "trade_count": 42,
+        "trade_notional": "1234567.89",
+        "aggressor_buy_notional": "700000",
+        "aggressor_sell_notional": "534567.89",
+        "book_updates": 18,
+        "bbo_changes": 7
+      }
+    }
+  },
+  "wallet": null,
+  "health": {
+    "seconds_since_last_message": 0.4,
+    "message_counts": {"l2Book": 120, "trades": 32}
+  }
+}
